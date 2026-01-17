@@ -1,0 +1,254 @@
+*{
+    margin : 0px;
+    padding : 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --dark-bg : #d0d3d4 ;
+    --dark-font-color : #fbfcfc ;
+}
+
+@import url('https://fonts.google.com/specimen/Nunito?categoryFilters=Sans+Serif:%2FSans%2FRounded');
+
+body{
+  font-family:"Roboto", sans-serif;
+  background-color: white;
+}
+
+body.dark{
+    background-color: black;
+}
+
+body.dark .DevDetective{
+    background-color: black;
+}
+
+body.dark .profile-container{
+    background-color:  var(--dark-bg);
+}
+
+body.dark #searchForm input{
+    background-color: var(--dark-bg) 
+}
+
+.DevDetective{
+    width : 100vw;
+    height : 100vh;
+    background-color: white;
+    text-align: center;
+}
+
+.headline{
+    width : 30%;
+    display : flex;
+    justify-content: space-between;
+    margin : 0 auto;
+    margin-top: 7rem;
+    margin-bottom: 20px;
+    font-family:"Roboto", sans-serif;
+    
+}
+
+body.dark .headline{
+    color : var(--dark-font-color);
+}
+
+.displayMode{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:0.5rem;
+}
+
+#modebtn{
+    width : 20px;
+    height: 20px;
+}
+
+#searchForm{
+    position: relative;
+    border : none;
+    margin : 0 auto;
+    width : 30%;
+    height : 35px;
+    box-shadow: rgb(168, 165, 165) 2px 2px 8px;
+}
+
+body.dark #searchForm{
+    background-color: var(--dark-bg);
+}
+
+#searchForm input{
+    width : 80%;
+    height : 35px;
+    position : relative;
+    border : none;
+    outline: none;
+}
+
+#searchForm img{
+    position: absolute;
+    left: 10px;
+    top : 10px;
+}
+
+#searchInput::placeholder{
+    color : rgb(77, 75, 75);
+    position : absolute;
+    top: 11px;
+    right : 130px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    border : none;
+}
+
+body.dark #searchInput::placeholder{
+    color : white;
+}
+
+#searchInput{
+    border : none;
+    cursor: pointer;
+}
+
+body.dark #searchInput{
+    background-color: var(--dark-bg);
+}
+
+.searchBtn{
+    position : absolute;
+    top : 4px;
+    right : 10px;
+    width : 70px;
+    height : 27px;
+    border-radius: 5px;
+    border : 1px rgb(7, 152, 255) solid;
+    background-color: rgb(7, 152, 255);
+    color : white;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+}
+
+body.dark .searchBtn{
+    background-color: white;
+    color : var(--dark-bg);
+    border : 1px var white solid;
+}
+
+.profile-container{
+    width : 30%;
+    margin : 0 auto;
+    display : flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top : 20px;
+    background-color: white;
+    box-shadow: rgb(168, 165, 165) 2px 2px 8px;
+    font-family:"Roboto", sans-serif;
+    padding : 15px;
+    line-height: 25px;
+}
+
+.avtar{
+    border-radius: 100%;
+}
+
+.detailInfo{
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom : 0px; 
+}
+
+.detailInfo p:nth-child(1){
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.detailInfo p:nth-child(2){
+    font-size: 10px;
+    font-weight: bold;
+    color: rgb(77, 75, 75);
+}
+
+[profileLink] {
+    font-size: 10px;
+    color :  rgb(70, 70, 255);
+
+}
+
+.biopara{
+    font-size : 11px;
+    font-weight: 500;
+    color : rgb(77, 75, 75);
+    letter-spacing: 0.7px;
+    padding : 10px;
+    padding-left : 0px;
+
+}
+
+.profileImg{
+    padding : 10px;
+}
+
+.flex-container{
+    display : flex;
+    flex-direction:column;
+    width : 85%;
+    text-align: start;
+    padding : 10px;
+    background-color: white;
+}
+
+.profileAct{
+    display:flex ;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgba(204, 220, 233, 0.404);
+    padding: 10px;
+    text-align: start;
+}
+
+[stats]{
+    font-size : 11px;
+    font-weight: 500;
+    color:rgb(77, 75, 75);
+    padding-bottom : 5px;
+}
+
+[count]{
+    font-size: 13px;
+    font-weight:bold;
+    color:rgb(77, 75, 75);
+}
+
+.socialMedia{
+    display : grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,1fr);
+}
+
+#container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+    gap:8px;
+    padding : 10px;
+}
+
+[info]{
+    font-size: 11px;
+    font-weight: 500;
+    color: rgb(77, 75, 75);
+}
+
+
+
+/* body.dark-mode{
+    background-color: red;
+    color : red;
+} */

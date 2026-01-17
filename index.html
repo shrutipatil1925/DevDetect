@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevDetective</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.google.com/specimen/Nunito?categoryFilters=Sans+Serif:%2FSans%2FRounded">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="DevDetective" id="display">
+
+        <!-- headline -container -->
+        <div class="headline">
+            <h2>DevDetective</h2>
+            <div class="displayMode">
+                <p id="modeName">Light</p>
+                <img src="lightmode.jp" alt="sun" id="modebtn">
+            </div>
+        </div>
+
+        <!-- search-Form -->
+        <form id="searchForm">
+            <img src="search.jpg" alt="search" width="18px" height="18px">
+            <input type="text" id="searchInput" placeholder="Enter a GitHub username...">
+            <button type="submit" class="searchBtn">Search</button>
+        </form>
+
+        <!-- profile-container -->
+        <div class="profile-container">
+            <div class="profileImg">
+                <img class="avtar"  src="unknown.jpg" width="60px" height="60px">
+            </div>
+
+            <div class="flex-container">
+                <div class="detailInfo">
+                    <!-- name& joiningDate -->
+                    <p class="name"></p>
+                    <p joinDate> </p>
+                </div>
+
+                <div class="profileLinkDiv">
+                    <a profileLink ></a>
+                </div>
+
+                <!-- description -->
+                <div class="biopara"></div>
+
+                <!-- profile activity -->
+                <div class="profileAct">
+                    <div class="reposDiv">
+                        <p stats>Repos</p>
+                        <p id="repos" count></p>
+                    </div>
+
+                    <div class="followerDiv">
+                        <p stats>Follower</p>
+                        <p id="follower" count></p>
+                    </div>
+
+                    <div class="followingDiv">
+                        <p stats>Following</p>
+                        <p id="following" count></p>
+                    </div>
+                </div>
+
+                 <!-- social media -->
+                <div class="socialMedia">
+                    <div class="locationDiv" id="container">
+                        <i class="fa-solid fa-location-dot" style="font-size: 18px; color:#8c8c8e;"></i>
+                        <p id="location" info></p>
+                    </div>
+
+                    <div class="linkDiv" id="container">
+                        <i class="fa-solid fa-link" style="font-size: 18px; color: #8c8c8e;"></i>
+                        <a id="websiteInfo" info></a>
+                    </div>
+
+                    <div class="twitterDiv" id="container">
+                        <i class="fa-brands fa-twitter" style="font-size: 18px; color: #8c8c8e;"></i>
+                        <a id="twitterInfo" info></a>
+                    </div>
+
+                    <div class="companyDiv" id="container">
+                        <i class="fa-solid fa-building" style="font-size: 18px; color: #8c8c8e;"></i>
+                        <p id="companyInfo" info></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
